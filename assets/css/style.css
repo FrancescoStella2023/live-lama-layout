@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --ollama-dark: black;
+    --ollama-lighter: white;
+}
+
+body {
+    font-family: sans-serif;
+    max-width: 512px;
+    margin: 0 auto;
+}
+
+
+image {
+    max-width: 100%;
+}
+
+.mobile_menu_icon {
+    position: absolute;
+    right: 1rem;
+    top: 1.5rem;
+    border-style: none;
+    font-size: 1.5rem;
+    background-color: transparent;
+}
+
+header {
+    position: relative;
+    padding: 1rem;
+}
+
+.btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 1.5rem;
+}
+
+.btn_dark {
+    background-color: var(--ollama-dark);
+    color: var(--ollama-lighter);
+}
+
+.btn_tool {
+    border: 1px solid gray;
+    padding: 1 2rem;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.jumbotron {
+    text-align: center;
+    padding: 2rem;
+}
+
+.jumbotron>p{
+    margin: 1rem 0;
+}
+
+.tools {
+    padding: 2rem;
+
+}
+
+.tool_category {
+    margin-top: 2rem;
+}
+
+.tool_category>h2 {
+    font-size: 1rem;
+}
+
+.ma1 {
+    margin: 1rem 0rem;
+}
